@@ -15,7 +15,7 @@
     "@lumaara/queue": "workspace:*",
     "@lumaara/service-auth": "workspace:*",
     "@lumaara/shared-types": "workspace:*",
-    "@node-saml/node-saml": "^5.1.0",
+    "@node-saml/node-saml": "^5.2.0",
     "@xmldom/xmldom": "^0.9.12",
     "bcryptjs": "^2.4.3",
     "cors": "^2.8.5",
@@ -34,9 +34,9 @@
     "@types/jsonwebtoken": "^9.0.7",
     "@types/node": "^22.7.0",
     "@types/nodemailer": "^7.0.12",
-    "@types/supertest": "^6.0.2",
-    "supertest": "^7.0.0",
-    "tsx": "^4.19.0",
+    "@types/supertest": "^7.2.1",
+    "supertest": "^7.3.2",
+    "tsx": "^4.23.16",
     "typescript": "^5.6.0",
     "vitest": "^3.2.7"
   }
